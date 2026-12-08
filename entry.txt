@@ -1,0 +1,2 @@
+Before writing any code, restate the task's acceptance criteria in one line and refuse to proceed until each one is testable.
+
